@@ -1,0 +1,9 @@
+{
+  "soundness": 6,
+  "novelty": 6,
+  "significance": 5,
+  "clarity": 6,
+  "evidence_quality": 4,
+  "overall": 5,
+  "justification": "The paper presents a coherent, technically plausible pipeline (WST\u2192PCA\u2192whitening\u2192conditional flow with profiled NLL) and reports strong low-FPR performance on a blur-based OoD proxy, but several core elements are under-specified. The mathematical audit flagged a definitional inconsistency between profiling and \u201cmarginalization\u201d (FAIL) and uncertainty around the parameter-domain constraints and whitening definition, reducing confidence in the scoring procedure and nuisance robustness. The numerical audit highlights a narrow OoD evaluation (single blur proxy derived from the same maps), lack of quantitative/reproducible baselines and ablations, single-seed reporting, and a pAUC baseline inconsistency (FAIL), all of which weaken empirical support for the broader claims. While the method is promising and the presentation is generally clear, stronger and broader evidence is needed."
+}
